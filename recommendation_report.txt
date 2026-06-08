@@ -1,0 +1,24 @@
+=====================================
+ E-COMMERCE RECOMMENDATION REPORT
+=====================================
+
+Visitor ID: 163561
+
+TOP 10 RECOMMENDATIONS
+----------------------
+Item ID: 188068 | Score: 130
+Item ID: 389220 | Score: 90
+Item ID: 451365 | Score: 90
+Item ID: 76933 | Score: 90
+Item ID: 227368 | Score: 90
+Item ID: 12490 | Score: 90
+Item ID: 144266 | Score: 90
+Item ID: 16012 | Score: 90
+Item ID: 379242 | Score: 90
+Item ID: 294607 | Score: 90
+
+SIMILAR PRODUCTS
+----------------
+No similar products found.
+
+Recall@10: 0.0
